@@ -13,6 +13,9 @@
   "_comment_splashText": "Optional line under the loader. Remove this key to hide it",
   "splashText": "📚 لمزيد من الدروس والامتحانات: medawina.com",
 
+  "NotePromo": "اكتشف المزيد من الدروس على موقعنا ✨",
+  "NoteLink": "https://www.medawina.com",
+  
   "_comment_3": "===== DOWNLOAD LINK =====",
   "_comment_downloadUrl": "Placeholder {fileId} is replaced by the file id. Remove this key to use the original univdocs link",
   "downloadUrl": "{{https://www.medawina.com/2026/10/download.html?{fileId}}}"
